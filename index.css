@@ -1,0 +1,294 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    color:white;
+    overflow-x:hidden;
+}
+
+#themeBtn{
+    position:fixed;
+    top:20px;
+    right:20px;
+    z-index:1000;
+}
+
+.dark{
+    background:#111;
+    color:white;
+}
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:22px;
+}
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:40px;
+}
+
+.card{
+    width:300px;
+    overflow:hidden;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+}
+
+.card img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+.message{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.message h2{
+    margin-bottom:25px;
+    font-size:35px;
+}
+
+.message p{
+    line-height:2;
+    font-size:18px;
+}
+
+.countdown{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.countdown h2{
+    margin-bottom:20px;
+}
+
+#timer{
+    font-size:35px;
+    font-weight:bold;
+}
+
+.love-button-section{
+    text-align:center;
+    padding:50px;
+}
+
+button{
+    background:white;
+    color:#ff4d6d;
+    border:none;
+    padding:15px 35px;
+    font-size:18px;
+    border-radius:40px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+#loveMessage{
+    margin-top:25px;
+    font-size:30px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    font-size:18px;
+}
+
+.heart{
+    position:fixed;
+    bottom:-50px;
+    font-size:24px;
+    animation:floatUp 5s linear forwards;
+    pointer-events:none;
+}
+
+@keyframes floatUp{
+
+    0%{
+        transform:translateY(0);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    #timer{
+        font-size:24px;
+    }
+
+    .card{
+        width:90%;
+    }
+}
+
+.cursor-heart{
+    position:absolute;
+    pointer-events:none;
+    animation:fade 1s linear;
+}
+
+@keyframes fade{
+    from{
+        opacity:1;
+        transform:scale(1);
+    }
+    to{
+        opacity:0;
+        transform:translateY(-30px);
+    }
+}
+
+#letterPopup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.8);
+justify-content:center;
+align-items:center;
+}
+
+.letter-box{
+background:white;
+color:black;
+padding:30px;
+border-radius:20px;
+width:400px;
+text-align:center;
+}
+
+
+#welcome-screen{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+
+    z-index:9999;
+}
+
+#welcome-screen h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+#welcome-screen p{
+    margin-bottom:20px;
+}
+
+#welcome-screen button{
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+#main-content{
+    display:none;
+}
+
+
+#password-screen{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+
+    z-index:9999;
+}
+
+#password-screen input{
+    padding:12px;
+    width:250px;
+    border:none;
+    border-radius:10px;
+    text-align:center;
+}
+
+#password-screen button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+#errorMsg{
+    margin-top:15px;
+    color:white;
+    font-weight:bold;
+}
+
+#main-content{
+    display:none;
+}
+
+
+
+.special-card{
+    max-width:700px;
+    margin:30px auto;
+    padding:25px;
+    background:rgba(255,255,255,0.15);
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+}

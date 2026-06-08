@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head >
+    <link rel="stylesheet" href="index.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sithum ❤️ Nikesha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+
+<body>
+
+    <div id="password-screen">
+
+    <h1>❤️ Welcome Nikesha ❤️</h1>
+
+    <p>Enter Your Special Password 🔐</p>
+
+    <input type="password" id="passwordInput" placeholder="Enter Password">
+
+    <br><br>
+
+    <button onclick="checkPassword()">
+        Open Surprise 🎁
+    </button>
+
+    <p id="errorMsg"></p>
+
+</div>
+
+
+
+<div id="main-content">
+
+    <div id="hearts-container"></div>
+
+<button id="themeBtn">🌙 Dark Mode</button>
+<script>
+const themeBtn = document.getElementById("themeBtn");
+
+themeBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+
+    if(document.body.classList.contains("dark")){
+        themeBtn.innerHTML = "☀️ Light Mode";
+    }else{
+        themeBtn.innerHTML = "🌙 Dark Mode";
+    }
+});
+</script>
+
+<audio id="bgMusic" loop>
+    <source src="birthdaysong.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn" onclick="toggleMusic()">
+    ⏹ Stop Music
+</button>
+
+<script>
+const music = document.getElementById("bgMusic");
+
+function toggleMusic(){
+
+    const btn = document.getElementById("musicBtn");
+
+    if(music.paused){
+
+        music.play();
+        btn.innerHTML = "⏹ Stop Music";
+
+    }else{
+
+        music.pause();
+        btn.innerHTML = "🎵 Play Music";
+
+    }
+}
+</script>
+
+
+
+
+
+
+
+    <section class="hero">
+        <h1>❤️ Sithum & Abhimani ❤️</h1>
+
+        <h2 id="typing"></h2>
+
+<script>
+const text = "Nikesha Abhimani ❤️";
+let i = 0;
+
+function typeWriter(){
+ if(i < text.length){
+   document.getElementById("typing").innerHTML += text.charAt(i);
+   i++;
+   setTimeout(typeWriter,100);
+ }
+}
+
+typeWriter();
+</script>
+
+        <p>Together Since 15 December 2025 ✨</p>
+        <h2 id="daysTogether"></h2>
+
+<script>
+const startDate = new Date("2025-12-15");
+const endDate = new Date("2026-06-11"); // target date
+
+const diff = endDate - startDate;
+
+const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+
+document.getElementById("daysTogether").innerHTML =
+`❤️ Together for ${days} days ❤️`;
+</script>
+    </section>
+
+    <section class="gallery">
+
+        <div class="card">
+            <img src="a4.jpeg" alt="Nikesha"
+            width="200" height="350">
+            
+        </div>
+
+        <div class="card">
+            <img src="a5.jpeg" alt="Nikesha"
+             width="200" height="390">
+        </div>
+
+      
+    </section>
+    <br>
+ <button onclick="openLetter()">
+💌 Open Love Letter
+</button>
+
+<div id="letterPopup">
+
+<div class="letter-box">
+
+<h2>For My 2'nd Mom ❤️</h2>
+
+<p>
+My Dearest Love ❤️🎂
+
+Heartfelt birthday wishes to you, my love! 💖
+
+You are the most beautiful part of my life. Your smile, which brightens my days, is always special to me. 🥰
+
+I pray that all your dreams come true and that this year brings you endless happiness, love, and beautiful memories. ❤️
+
+I love you so much... today, tomorrow, and always. 🌹✨
+
+Happy Birthday, My Love! 🎂❤️
+ 
+Every day feels brighter because of you.
+Thank you for all the beautiful memories.
+<br>
+Nick Name = Chuty manika
+</p>
+
+<button onclick="closeLetter()">Close</button>
+
+</div>
+
+</div>
+
+
+
+
+
+
+<script>
+
+function openLetter(){
+document.getElementById("letterPopup").style.display="flex";
+}
+
+function closeLetter(){
+document.getElementById("letterPopup").style.display="none";
+}
+
+
+</script>
+
+
+    <section class="message">
+        <h2>💌 For Nikesha Abhimani 💌</h2>
+
+        <p>
+            Dear Abhi,
+            <br><br>
+
+            Thank you for being a beautiful part of my life.
+            Your smile brings happiness to my days and your presence makes every moment special.
+
+            <br><br>
+
+            Since 15 December 2025, life has become more meaningful and memorable.
+
+            <br><br>
+
+            I appreciate every memory we share and every smile you bring.
+
+            <br><br>
+
+            ❤️ With Love ❤️
+            <br>
+            
+            Sithum Nanayakkara
+            </p>
+
+            <br>
+            <div class="special-card">
+    <h2>💖 A Message From Sithum</h2>
+    
+        No matter what happens, I will always appreciate the happiness,
+        memories, and smiles you bring into my life.
+    </p>
+</div>
+
+            <br>
+
+            <img src="a.jpeg" alt="nikesha" width="170" height="200" class="popup-img">
+            <img src="a2.jpeg" alt="nikesha" width="170" height="200">
+            <img src="a3.jpeg" alt="nikesha" width="170" height="200">
+            <img src="a6.jpeg" alt="nikesha" width="170" height="200">
+
+            <script>
+
+
+
+
+function checkPassword(){
+
+    const password =
+    document.getElementById("passwordInput").value;
+
+    if(password === "200711"){
+
+        document.getElementById("password-screen").style.display = "none";
+
+        document.getElementById("main-content").style.display = "block";
+
+        const music = document.getElementById("bgMusic");
+
+        music.play();
+
+    }else{
+
+        document.getElementById("errorMsg").innerHTML =
+        "❌ Wrong Password";
+
+    }
+
+}
+
+</script>
+
+
+
+           
+<button onclick="reason()">❤️ Why You're Special</button>
+<p id="reasonText"></p>
+
+<script>
+const reasons = [
+"Your smile 😊",
+"Your kindness ❤️",
+"Your caring nature 🌹",
+"The happiness you bring ✨",
+"Being yourself 💕"
+];
+
+function reason(){
+ const random = Math.floor(Math.random()*reasons.length);
+ document.getElementById("reasonText").innerHTML = reasons[random];
+}
+</script>
+        
+    <section class="countdown">
+        <h2>🎂 Countdown To Nikesha's Birthday 🎂</h2>
+
+        <div id="timer">
+            Loading...
+        </div>
+    </section>
+    <br>
+     <img src="a7.jpeg" alt="nikesha" width="170" height="200">
+            <img src="a8.jpeg" alt="nikesha" width="170" height="200">
+            <img src="a10.jpeg" alt="nikesha" width="170" height="200">
+            <img src="a9.jpeg" alt="nikesha" width="170" height="200">
+
+    <section class="love-button-section">
+
+        <button onclick="showLove()">
+            Click Here ❤️
+        </button>
+
+        <h2 id="loveMessage"></h2>
+
+    </section>
+
+    <h2>✨ A Promise</h2>
+
+<p>
+No matter where life takes us,
+I will always appreciate you,
+respect you, and treasure the memories we create.
+</p>
+            <br>
+
+
+    <footer>
+        ❤️ Made By Sithum Nanayakkara For Nikesha Abhimani ❤️
+    </footer>
+<script>
+    const birthday = new Date("2026-06-11T00:00:00").getTime();
+
+setInterval(() => {
+
+    const now = new Date().getTime();
+    const distance = birthday - now;
+
+    if(distance < 0){
+
+        document.getElementById("timer").innerHTML =
+        "🎉 Happy Birthday Nikesha Abhimani! 🎂❤️";
+
+        return;
+    }
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("timer").innerHTML =
+        `${days} Days ${hours} Hours ${minutes} Minutes ${seconds} Seconds`;
+
+}, 1000);
+
+
+        function showLove() {
+            document.getElementById("loveMessage").innerHTML =
+                "❤️ Abhi, You Are My Favorite Person ❤️";
+        }
+
+
+        setInterval(() => {
+
+            const heart = document.createElement("div");
+
+            heart.classList.add("heart");
+
+            heart.innerHTML = "❤️";
+
+            heart.style.left = Math.random() * 100 + "vw";
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+
+        }, 300);
+
+    </script>
+
+<script>
+document.addEventListener("mousemove",(e)=>{
+
+    const heart = document.createElement("div");
+
+    heart.innerHTML="❤️";
+    heart.classList.add("cursor-heart");
+
+    heart.style.left=e.pageX+"px";
+    heart.style.top=e.pageY+"px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },1000);
+
+});
+</script>
+
+
+
+</div>
+</body>
+</html>
